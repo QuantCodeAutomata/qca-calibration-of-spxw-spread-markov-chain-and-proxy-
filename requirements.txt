@@ -1,0 +1,33 @@
+# Core numerical stack
+numpy
+pandas
+scipy
+
+# Visualisation
+matplotlib
+seaborn
+
+# Performance
+numba
+
+# Data I/O
+pyarrow
+
+# Testing
+pytest
+
+# Market data
+# Massive REST API client for SPXW tick-level quote data
+massive
+
+# Options pricing / Greeks
+# py_vollib may need to be installed from source:
+#   pip install git+https://github.com/vollib/py_vollib.git
+py_vollib
+
+# Machine learning utilities
+scikit-learn
+xgboost
+
+# Statistical analysis
+statsmodels

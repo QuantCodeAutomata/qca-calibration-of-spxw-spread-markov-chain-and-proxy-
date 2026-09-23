@@ -1,0 +1,36 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.env
+
+# ── Data files ────────────────────────────────────────────────────────────────
+# Ignore raw/intermediate CSVs in data/ but keep results/*.csv as deliverables
+data/*.csv
+
+# Ignore Parquet caches everywhere except results/
+*.parquet
+!results/*.parquet
+
+# ── Numba JIT cache ───────────────────────────────────────────────────────────
+.numba/
+numba_cache/
+
+# ── NumPy binary arrays ───────────────────────────────────────────────────────
+# Ignore intermediate .npz files but keep results/*.npz as deliverables
+*.npz
+!results/*.npz
+
+# ── Test and tool caches ──────────────────────────────────────────────────────
+.pytest_cache/
+
+# ── Build and packaging ───────────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+.DS_Store
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
